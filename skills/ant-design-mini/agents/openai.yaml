@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ant Design Mini"
+  short_description: "Ant Design Mini component library for mini-programs including…"
+  default_prompt: "Use $ant-design-mini to help with my current task: Provides comprehensive guidance for Ant Design Mini component library for mini-programs including components, themes, and platform support."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ant Design Vue"
+  short_description: "Ant Design Vue (AntDV) component library for Vue 3"
+  default_prompt: "Use $ant-design-vue to help with my current task: Provides comprehensive guidance for Ant Design Vue (AntDV) component library for Vue 3."
